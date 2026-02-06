@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spa Relax & Care</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="app">
+<section id="login" class="section active">
+<h2>Bienvenido</h2>
+<input type="email" id="email" placeholder="Correo">
+<input type="password" id="password" placeholder="Contraseña">
+<button onclick="login()">Ingresar</button>
+<p id="loginMsg"></p>
+</section>
+
+
+<section id="inicio" class="section">
+<h2>Spa Relax & Care</h2>
+<p>Relajación, armonía y bienestar para tu cuerpo y mente.</p>
+</section>
+
+
+<section id="galeria" class="section galeria">
+<h2>Galería</h2>
+<img src="spa1.jpg" alt="Spa 1">
+<img src="spa2.jpg" alt="Spa 2">
+<img src="spa3.jpg" alt="Spa 2">
+
+</section>
+
+
+<section id="contacto" class="section">
+<h2>Contáctanos</h2>
+<form onsubmit="enviarFormulario(event)">
+<input type="text" placeholder="Nombre" required>
+<input type="email" placeholder="Correo" required>
+<input type="tel" placeholder="Teléfono" required>
+<textarea placeholder="Dudas"></textarea>
+<button type="submit">Enviar</button>
+</form>
+
+
+<button onclick="mostrarUbicacion()">Ver ubicación</button>
+<p id="ubicacion"></p>
+
+
+<iframe src="https://www.google.com/maps?q=spa&output=embed" loading="lazy"></iframe>
+</section>
+
+
+<nav class="bottom-nav">
+<button onclick="mostrarSeccion('inicio')">Inicio</button>
+<button onclick="mostrarSeccion('galeria')">Galería</button>
+<button onclick="mostrarSeccion('contacto')">Contacto</button>
+</nav>
+</div>
+
+
+<script src="funciones.js"></script>
+</body>
+</html>
+
